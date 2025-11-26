@@ -1,0 +1,117 @@
+/* CONFIG GERAL */
+body {
+  margin: 0;
+  background: #dfeaea;
+  font-family: Arial, sans-serif;
+}
+
+/* BANNER COM MAIS QUALIDADE */
+.banner {
+  width: 100%;
+  height: 220px; /* aumentei a altura */
+  overflow: hidden;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* evita distorção e deixa com qualidade */
+}
+
+/* TÍTULO CENTRAL */
+.titulo {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 28px;
+}
+
+/* LAYOUT PRINCIPAL */
+.container {
+  position: relative;
+  width: 95%;
+  margin: auto;
+  margin-top: 100px; /* desce os textos */
+}
+
+
+/* COLUNA ESQUERDA */
+.col-esquerda {
+  width: 60%;
+  float: left;
+}
+
+/* COLUNA DIREITA */
+.col-direita {
+  width: 35%;
+  float: right;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;  /* distância entre as imagens */
+}
+
+/* CARDS DE TEXTO */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #00000020;
+  margin-bottom: 20px;
+}
+
+/* IMAGENS EM COLUNA */
+.foto-card {
+  text-align: center;
+}
+
+.foto-card img {
+  width: 60%;   /* diminui as imagens */
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00000025;
+}
+
+
+
+ .cabecalho2{
+    background: #d6da17;
+    width: 100%;
+    height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    
+
+    .header-container{
+        width: 100%;
+        max-width: 1220px;
+        margin-inline: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        
+
+        h1{
+            color:#fff;
+        }
+
+
+        ul{
+            list-style: none;
+            display: flex;
+            gap: 6rem;
+            justify-content: center;
+        }
+
+        a{
+            color: #fff;
+            text-decoration: none;
+            font-weight: 1000;
+        }
+
+        li:hover{
+            transform: scale(1.1);
+            transition: 0.4s;
+        }
+    }
+}

@@ -1,79 +1,80 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="home.css">
-    <title>Position No CSS</title>
+    <title>Brasil - Informações</title>
 </head>
 <body>
-<header>
-    <div class="header-container">
-        <h1>Brasil</h1>
+   <header>
+<div class="header-container">
+        <h1>Position No CSS</h1>
 
-        <nav>
+    <nav>
+        <ul>
+            <li>
+                <a href="home.html">Home</a>
+            <li>
+                <a href="cultura.html">Cultura</a>
+            </li>
+            <li>
+                <a href="pontos.html">Pontos Turisticos</a>
+            </li>
+            <li>
+                <a href="culinaria.html">Culinaria</a>
+            </li>
+            <li>
+                <a href="#fixed">Economia</a>
+            </li>
+            <li>
+                <a href="#fixed">Quiz</a>
+            </li>
+       
+        </ul>
+    </nav>
+</div>
+   </header> 
+
+    <!-- PRIMEIRA FILEIRA DE CARDS -->
+    <section class="container">
+
+        <div class="card">
+            <h2>Um País Gigante</h2>
+
+            <p>O Brasil é o maior país da América do Sul e um dos mais diversos do mundo em cultura, clima e natureza.</p>
+
             <ul>
-                <li><a href="#static">Home</a></li>
-                <li><a href="#relative">Cultura</a></li>
-                <li><a href="#absolute">Pontos turísticos</a></li>
-                <li><a href="#fixed">Culinaria</a></li>
-                <li><a href="#fixed">Economia</a></li>
-                <li><a href="#fixed">Quiz</a></li>
+                <li>26 estados + Distrito Federal</li>
+                <li>Mais de 200 milhões de habitantes</li>
+                <li>5 regiões diferentes</li>
             </ul>
 
+            <img src="imgmapa.jpg" class="img-card" alt="Mapa do Brasil">
+        </div>
 
-    </div>
-        </nav>
-    </div>
-</header>
+        <div class="card">
+            <h2>Nossa Natureza</h2>
 
+            <p>O Brasil abriga a maior floresta tropical do mundo, milhares de espécies e paisagens únicas.</p>
 
-   <main>
-   <div class="main-container">
-     <section id="static">
-     <h2>Position : Static</h2>
+            <img src="imgrio.jpg" class="img-card" alt="Praia do Rio de Janeiro">
+        </div>
 
-     <p>
-     No CSS, o valor <strong>position : static</strong> é o comportamento <mark>padrão de todos os elementos HTML.</mark> Isso significa que o elemento é posicionado de acordo com o fluxo normal da página, sem a possibilidade de alterar sua posição com propriedades como top, right, bottom ou left. Em outras palavras, um elemento com position: static não é afetado por coordenadas de posicionamento e não cria um novo contexto de empilhamento (stacking context). Esse tipo de posicionamento é ideal quando não se deseja manipular a localização do elemento manualmente,
-     deixando o navegador organizar os elementos de forma natural, de cima para baixo e da esquerda para a direita.</p>
     </section>
 
-    <section id="relative">
-        <h2>Position : Relative</h2>
+    <!-- CARD INFERIOR MAIOR -->
+    <section class="container">
+        <div class="card grande">
+            <h2 class="titulo-explicacao">Explicação da Bandeira</h2>
 
-        <div></div>
-        <div class="purple"></div>
-        <div></div>
-
-        <p>
-            No CSS, o  <strong>position: relative</strong> permite posicionar <mark> um elemento em relação à sua posição original</mark> no fluxo normal da página. Isso significa que, ao aplicar propriedades como top, right, bottom ou left, o elemento se move a partir do ponto onde normalmente estaria, sem afetar o espaço que ocupa no layout — ou seja, os outros elementos continuam se comportando como se ele ainda estivesse em sua posição original. Além disso, quando um elemento tem position: relative, ele pode servir como 
-            referência de posicionamento (ou container de referência) para elementos filhos com position: absolute, o que é muito útil para criar layouts mais controlados e precisos.
-        </p>
+            <p>
+                A bandeira do Brasil é composta por um retângulo verde, um losango amarelo e um círculo azul, com 27 estrelas brancas representando os estados brasileiros. A bandeira foi oficialmente adotada em 19 de novembro de 1889, após a Proclamação da República, substituindo a bandeira do Império.
+                <br><br>
+                As cores têm significados específicos: o verde simboliza a natureza, o amarelo representa o ouro, o azul representa o céu e os rios, e o branco representa a paz. A frase "Ordem e Progresso" na faixa branca, inspirada pelo positivismo de Auguste Comte, reflete o desejo por um país organizado e em crescimento.
+            </p>
+        </div>
     </section>
-
-    <section id="absolute">
-         <h2>Position : Absolute</h2>
-
-        <div></div>
-        <div class="blue"></div>
-        <div></div>
-
-        <p>No CSS, o <strong>position: absolute</strong> <mark>remove o elemento do fluxo normal da página</mark> e o posiciona em relação ao primeiro ancestral posicionado (ou seja, um elemento pai que tenha position diferente de static). Caso não exista nenhum ancestral posicionado, ele será alinhado em relação ao próprio documento (viewport). As propriedades top, right, bottom e left definem a distância do elemento em relação às bordas do seu elemento de referência. Como ele sai do fluxo, outros elementos da página se comportam como se ele não existisse,
-             o que é útil para criar layouts sobrepostos, caixas flutuantes e elementos de interface, mas requer cuidado para não quebrar o alinhamento geral da página.</p>
-    </section>
-
-    <section class="fixed">
-        <h2>Position : Fixed</h2>
-        <p>
-            No CSS, o <strong>position: fixed</strong> faz com que o elemento seja <mark>posicionado de forma fixa em relação à janela de visualização</mark> (viewport), ou seja, 
-            ele permanece no mesmo lugar mesmo quando o usuário rola a página. As propriedades top, right, bottom e left definem sua posição fixa na tela. 
-            Esse tipo de posicionamento é muito usado para criar menus fixos, botões flutuantes ou barras de navegação que permanecem sempre visíveis. 
-            Diferente do absolute, o elemento com fixed não se move junto com o conteúdo e não depende de nenhum elemento pai para definir sua posição
-             — ele está sempre preso à janela do navegador.
-        </p>
-    </section>
-   </div>
-   </main>
 
 </body>
 </html>

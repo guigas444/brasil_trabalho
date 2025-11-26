@@ -1,23 +1,82 @@
-*{
-    margin: 0;
+body {
     padding: 0;
+    margin: 0;
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
-   scroll-padding-top: 11.5rem;
-    scroll-behavior: smooth;
+    background: #eef2f3;
 }
 
-:root{
-    font-size: 62.5%;
+/* --- CONTÊINER DOS CARDS --- */
+.container {
+    width: 90%;
+    margin: 40px auto;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;  /* deixa tudo centralizado */
+    gap: 40px;
 }
 
-body{
-    font-size: 1.6rem;
+/* --- CARD PADRÃO --- */
+.card {
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    
+    
 }
 
-header{
-    background-color: darkgreen;
-    position: fixed;
+/* --- TITULO DOS CARDS --- */
+.card h2 {
+    color: #0056A0;
+    margin-bottom: 10px;
+    font-size: 26px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* --- TEXTO DOS CARDS --- */
+.card p {
+    font-size: 16px;
+    line-height: 1.6;
+    
+}
+
+/* --- LISTA --- */
+ul {
+    margin-top: 15px;
+}
+
+/* --- IMAGEM DOS CARDS SUPERIORES --- */
+.img-card {
+    width: 230px;
+    position: absolute;
+    right: 20px;
+    top: 60px;
+    border-radius: 10px; /* bom para fotos como a do Rio */
+}
+
+/* --- CARD INFERIOR GRANDE --- */
+.grande {
+    width: 700px;
+    text-align: center;
+    padding: 40px;
+}
+
+/* --- TÍTULO DO CARD INFERIOR --- */
+.titulo-explicacao {
+    color: #0056A0;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-decoration: underline solid #4c4cff 4px;
+}
+
+  header{
+    background: #183516;
     width: 100%;
     height: 12rem;
     display: flex;
@@ -51,7 +110,8 @@ header{
         a{
             color: #fff;
             text-decoration: none;
-            font-weight: 700;
+            font-weight: 1000;
+
         }
 
         li:hover{
@@ -61,74 +121,3 @@ header{
     }
 }
 
-main{
-    background-color: rgb(210, 211, 196);
-    padding-block: 5rem;
-}
-
-.main-container{
-
-max-width: 1220px;
-margin-inline: auto;
-padding-block: 14.8rem 4rem;
-margin: 0 auto;
-
-h2{
-    text-align: center;
-    margin-bottom: 2rem;
-}
-
-p{
-    max-width: 60rem;
-    text-align: center;
-    margin-inline: auto;
-    line-height: 2.5rem;
-}
-
-mark{
-    background: #b6e72e;
-}
-
-section{
-    margin-bottom: 4rem;
-
-    div{
-        width: 6rem;
-        height: 6rem;
-        background: rgb(9, 78, 44);
-        margin-inline: auto;
-        margin-bottom: 2rem;
-    }
-
-    .purple{
-        background: red;
-    }
-}
-}
-
-#relative{
-    .purple{
-        position: relative;
-        top: 3rem;
-        left: 5rem;
-    }
-}
-
-#absolute{
-.blue{
-    position: absolute;
-    bottom: 2rem;
-    left: 2rem;
-}
-}
-
-.arrow{
-    background-color: #36d19d;
-    width: fit-content;
-    padding: 1rem;
-   border-radius: 50%;
-   position: absolute; 
-   position: fixed;
-   bottom: 4rem;
-   right: 4rem;
-}

@@ -8,30 +8,41 @@
 </head>
 <body>
 
-    <header class="topo">
-        <nav class="menu">
-            <a href="login.html">Login</a>
-            <a href="cadastro.html">Cadastro</a>
-            <a href="home.html">Home</a>
-            <a href="cultura.html">Cultura</a>
-            <a href="pontos.html">Pontos Turísticos</a>
-            <a href="culinaria.html">Culinária</a>
-            <a href="economia.html">Economia</a>
-            <a href="quiz-perguntas.html">Quiz</a>
-        </nav>
-        <h1 class="titulo">Quizz</h1>
-    </header>
+<header>
+    <nav class="menu">
+        <a href="login.html">Login</a>
+        <a href="cadastro.html">Cadastro</a>
+        <a href="home.html">Home</a>
+        <a href="cultura.html">Cultura</a>
+        <a href="pontos.html">Pontos Turísticos</a>
+        <a href="culinaria.html">Culinária</a>
+        <a href="economia.html">Economia</a>
+        <a href="quiz-perguntas.html">Quiz</a>
+    </nav>
+    <h1 class="titulo">Quiz</h1>
+</header>
 
-    <main class="conteudo">
-        <h2 class="pergunta">1. Qual foi o primeiro nome do Brasil?</h2>
+<h2 class="pergunta">1. Qual foi o primeiro nome do Brasil?</h2>
 
-        <ul class="opcoes">
-            <li><button>Ilha de Vera Cruz</button></li>
-            <li><button>Brasil</button></li>
-            <li><button>Terra de Santa Cruz</button></li>
-            <li><button>Terra de Vera Cruz</button></li>
-        </ul>
+<div class="opcoes">
+
+    <input type="radio" name="q1" id="op1">
+    <label for="op1" class="opcao">Ilha de Vera Cruz</label>
+
+    <input type="radio" name="q1" id="op2">
+    <label for="op2" class="opcao">Brasil</label>
+
+    <input type="radio" name="q1" id="correta">
+    <label for="correta" class="opcao">Terra de Santa Cruz</label>
+
+    <input type="radio" name="q1" id="op3">
+    <label for="op3" class="opcao">Terra de Vera Cruz</label>
+
+    <a class="next" href="quiz2.html">Próxima pergunta →</a>
+
+</div>
+
     </main>
-
+    
 </body>
 </html>

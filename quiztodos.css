@@ -4,71 +4,65 @@
     box-sizing: border-box;
 }
 
+/* Fundo + imagem */
 body {
     font-family: Arial, sans-serif;
-    background-image: url("ceu.png");
+    background-image: url("fundo-quiz.png");
     background-size: cover;
-    background-repeat: no-repeat;
     background-position: center;
+    background-repeat: no-repeat;
     min-height: 100vh;
-    padding: 20px;
 }
 
-/* Container principal */
-.quiz-container {
-    background-color: rgba(255, 255, 255, 0.1);
-    border-radius: 15px;
-    max-width: 700px;
-    margin: 40px auto;
-    padding: 30px;
+/* BARRA VERDE DO TOPO */
+.topo {
+    width: 100%;
+    background-color: #0b4d19;
+    padding: 15px 0;
     text-align: center;
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
 }
 
-/* Título */
-.quiz-container h1 {
-    font-size: 26px;
-    margin-bottom: 20px;
-    text-shadow: 0 0 4px black;
+/* MENU */
+.menu a {
     color: white;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 15px;
 }
 
-/* Alternativas */
-.options label {
-    display: block;
+/* PERGUNTA */
+.pergunta {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 40px;
+    color: white;
+    text-shadow: 0 0 6px black;
+}
+
+/* LISTA DAS OPÇÕES */
+.opcoes {
+    list-style: none;
+    max-width: 380px;
+    margin: 30px auto 0 auto;
+    padding: 0;
+    text-align: center;
+}
+
+/* BOTÕES */
+.opcoes button {
+    width: 100%;
+    background: white;
+    border: 2px solid #ddd;
+    padding: 18px;
     margin: 12px 0;
-    font-size: 18px;
-    color: white;
-    cursor: pointer;
-}
-
-/* Botões */
-.buttons {
-    margin-top: 25px;
-}
-
-button {
-    padding: 12px 25px;
-    font-size: 16px;
-    border: none;
+    font-size: 22px;
     border-radius: 8px;
     cursor: pointer;
-    margin: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
     transition: 0.2s;
 }
 
-button:hover {
-    opacity: 0.8;
-}
-
-/* Botões individuais */
-.next-btn {
-    background-color: #4CAF50;
-    color: white;
-}
-
-.prev-btn {
-    background-color: #2196F3;
-    color: white;
+.opcoes button:hover {
+    transform: scale(1.03);
 }

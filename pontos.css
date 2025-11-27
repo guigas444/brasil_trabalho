@@ -36,6 +36,10 @@ body {
     border: 3px solid transparent;
 }
 
+/* Borda roxa no Cristo Redentor */
+#cristo img {
+    border-color: #b46cff;
+}
 
 /* ---- POSICIONAMENTO ---- */
 #cristo {

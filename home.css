@@ -1,67 +1,62 @@
-/* --- RESET --- */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-body {
-    background: #e9eef1;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* ------------------------------- */
-/* -----------  HEADER  ---------- */
-/* ------------------------------- */
+body {
+    background-color: #eef3f7;
+}
+
+/* ======== HEADER ======== */
 header {
-    background: #0c310a;
     width: 100%;
-    height: 70px;
-    display: flex;
-    align-items: center;
+    background-color: #003300; /* verde escuro */
+    padding: 10px 0;
 }
 
 .header-container {
-    width: 90%;
+    max-width: 1200px;
     margin: auto;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
-.header-container h1 {
+header h1 {
     color: white;
-    font-size: 34px;
-    font-weight: 700;
+    font-size: 32px;
+    margin-left: 20px;
 }
 
-/* Menu */
 nav ul {
-    display: flex;
     list-style: none;
-    gap: 40px;
+    display: flex;
+    margin-right: 20px;
+}
+
+nav ul li {
+    margin-left: 25px;
 }
 
 nav ul li a {
     color: white;
     text-decoration: none;
-    font-size: 20px;
-    font-weight: 600;
-}
-
-nav ul li:hover {
-    transform: scale(1.07);
+    font-size: 18px;
+    font-weight: bold;
     transition: 0.3s;
 }
 
-/* ------------------------------ */
-/* ----------  BANNER  ---------- */
-/* ------------------------------ */
+nav ul li a:hover {
+    color: #cccccc;
+}
 
+/* ======== BANNER ======== */
 .banner {
     width: 100%;
-    height: 320px;
-    background-image: url("banner\ \(2\).png"); /* coloque sua imagem real aqui */
+    height: 220px;
+    background-image: url('banner\ \(2\).png'); /* troque pela sua imagem */
     background-size: cover;
     background-position: center;
     position: relative;
@@ -69,23 +64,19 @@ nav ul li:hover {
 
 .banner-texto {
     position: absolute;
+    bottom: 25px;
     left: 50px;
-    bottom: 40px;
-
-    background: rgba(0, 0, 0, 0.6);
-    padding: 15px 25px;
-    border-radius: 8px;
-
-    font-size: 26px;
-    font-weight: 700;
+    background-color: #004d00;
     color: white;
+    padding: 15px 30px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 8px;
 }
 
-/* ------------------------------ */
-/* -----------  CARDS  ---------- */
-/* ------------------------------ */
+/* ======== SEÇÃO DE CARDS ======== */
 .container {
-    width: 90%;
+    max-width: 1200px;
     margin: 40px auto;
     display: flex;
     justify-content: center;
@@ -93,51 +84,54 @@ nav ul li:hover {
     flex-wrap: wrap;
 }
 
+/* ======== CARDS PADRÃO ======== */
 .card {
-    width: 450px;
-    padding: 30px;
-    background: white;
-    border-radius: 22px;
-    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
-    position: relative;
+    width: 350px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
 }
 
 .card h2 {
-    font-size: 22px;
-    color: #0055a6;
+    color: #004d99;
     margin-bottom: 10px;
 }
 
 .card p {
-    margin-top: 8px;
-    line-height: 1.6;
+    font-size: 14px;
+    color: #333;
 }
 
-/* imagem dos cards */
+.card ul {
+    margin-top: 10px;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
 .img-card {
-    width: 180px;
-    position: absolute;
-    right: 20px;
-    top: 50px;
+    width: 100%;
+    margin-top: 15px;
     border-radius: 10px;
 }
 
-/* ------------------------------ */
-/* --------- CARD GRANDE -------- */
-/* ------------------------------ */
-.grande {
+/* ======== CARD GRANDE ======== */
+.card.grande {
     width: 750px;
-    background: white;
-    border-radius: 22px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
     text-align: center;
-    padding: 40px;
-    margin-top: 10px;
-    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
 }
 
-.titulo-explicacao {
-    font-size: 24px;
-    color: #0055a6;
-    margin-bottom: 18px;
-    text-decoration: underline solid #4455ff 3px;
+.card.grande h2 {
+    font-size: 20px;
+    color: #004d99;
+    margin-bottom: 15px;
+}
+
+.card.grande p {
+    text-align: justify;
+    font-size: 15px;
+    color: #333;
 }

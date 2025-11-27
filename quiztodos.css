@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-/* Fundo + imagem */
+
 body {
     font-family: Arial, sans-serif;
     background-image: url("fundo-quiz.png");
@@ -14,7 +14,7 @@ body {
     min-height: 100vh;
 }
 
-/* BARRA VERDE DO TOPO */
+
 .topo {
     width: 100%;
     background-color: #0b4d19;
@@ -22,7 +22,6 @@ body {
     text-align: center;
 }
 
-/* MENU */
 .menu a {
     color: white;
     margin: 0 8px;
@@ -30,7 +29,7 @@ body {
     font-size: 15px;
 }
 
-/* PERGUNTA */
+
 .pergunta {
     text-align: center;
     font-size: 30px;
@@ -40,7 +39,7 @@ body {
     text-shadow: 0 0 6px black;
 }
 
-/* LISTA DAS OPÇÕES */
+
 .opcoes {
     list-style: none;
     max-width: 380px;
@@ -49,7 +48,7 @@ body {
     text-align: center;
 }
 
-/* BOTÕES */
+
 .opcoes button {
     width: 100%;
     background: white;

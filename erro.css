@@ -12,7 +12,7 @@ body {
     height: 100vh;
 }
 
-/* Caixa de erro */
+
 .caixa-erro {
     background: rgba(255, 0, 0, 0.75);
     padding: 30px;

@@ -13,7 +13,7 @@ body {
     min-height: 100vh;
 }
 
-/* BARRA VERDE DO TOPO */
+
 header {
     background-color: #0b4d19;
     text-align: center;
@@ -27,7 +27,7 @@ header .titulo {
     font-weight: bold;
 }
 
-/* MENU */
+
 .menu a {
     color: white;
     margin: 0 8px;
@@ -39,7 +39,7 @@ header .titulo {
     margin-bottom: 8px;
 }
 
-/* PERGUNTA */
+
 .pergunta {
     text-align: center;
     font-size: 28px;
@@ -49,7 +49,7 @@ header .titulo {
     text-shadow: 0 0 6px black;
 }
 
-/* CONTAINER DAS OPÇÕES */
+
 .opcoes {
     max-width: 380px;
     margin: 25px auto;
@@ -60,7 +60,7 @@ header .titulo {
     display: none;
 }
 
-/* OPÇÃO (BOTÕES BRANCOS) */
+
 .opcao {
     display: block;
     width: 100%;
@@ -79,13 +79,12 @@ header .titulo {
     transform: scale(1.03);
 }
 
-/* Quando marcar */
+
 input:checked + .opcao {
     border-color: #0b4d19;
     box-shadow: 0 0 12px #0b4d19;
 }
 
-/* BOTÃO DE PRÓXIMA PERGUNTA */
 .next {
     display: none;
     background-color: #0b4d19;
@@ -98,7 +97,7 @@ input:checked + .opcao {
     box-shadow: 0 4px 10px rgba(0,0,0,0.3);
 }
 
-/* APENAS APARECE QUANDO A CORRETA FOR CLICADA */
+
 #correta:checked ~ .next {
     display: inline-block;
 }

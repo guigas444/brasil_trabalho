@@ -1,13 +1,18 @@
-/* RESET básico */
-* { box-sizing: border-box; }
+
+* { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
 body {
   margin: 0;
   font-family: "Inter", "Arial", sans-serif;
   background: #eef5f5;
   color: #111;
+
 }
 
-/* BANNER */
+
 .banner {
   position: relative;
   width: 100%;
@@ -23,8 +28,8 @@ body {
   display: block;
 }
 
-/* Caixa superior com o texto grande (sobre o banner) */
-.top-box {
+
+.textobanner {
   position: absolute;
   left: 22px;
   top: 12px;
@@ -37,34 +42,32 @@ body {
   line-height: 1.15;
 }
 
-/* ÁREA PRINCIPAL */
-.main-wrap {
+
+.posicao {
   max-width: 1100px;
   margin: 22px auto;
   padding: 0 16px;
 }
 
-/* Content serve como referência (relative) para itens absolutos se necessário */
+
 .content {
   position: relative;
-  min-height: 720px; /* ajuste conforme necessidade */
+  min-height: 720px; 
 }
 
-/* Coluna esquerda: usar absolute para posicionar os cartões */
-.left-col {
+
+.esquerda {
   position: absolute;
   left: 0;
-  width: 56%;        /* ocupa a maior parte à esquerda */
+  width: 56%;        
   padding-right: 12px;
 }
 
-/* cartões brancos arredondados */
-.card {
+
+.cartao {
   background: #fff;
   border-radius: 16px;
-
   padding: 20px;  
-
   padding: 20px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.06);
   color: #222;
@@ -72,8 +75,8 @@ body {
   line-height: 1.6;
 }
 
-/* posicionamento vertical dos dois blocos */
-.resumo {
+
+.texto {
   position: absolute;
   top: 6px;
   left: 0;
@@ -82,18 +85,18 @@ body {
   overflow: auto;
 }
 
-.setores {
+.setor {
   position: absolute;
   left: 0;
   right: 0;
-  top: 340px;   /* abaixo do resumo */
+  top: 340px;   
   height: 340px;
   overflow: auto;
   padding-top: 18px;
 }
 
-/* coluna direita: gráfico alinhado à direita */
-.right-col {
+
+.direita {
   position: absolute;
   right: 0;
   width: 40%;

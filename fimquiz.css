@@ -12,7 +12,7 @@ body {
     height: 100vh;
 }
 
-/* Caixa final */
+
 .caixa-final {
     background: rgba(0, 150, 0, 0.75);
     padding: 35px;
@@ -23,17 +23,22 @@ body {
     box-shadow: 0px 0px 12px rgba(0,0,0,0.5);
 }
 
-.caixa-final h1 {
+.caixa-fina{
+ h1 {
     margin-bottom: 10px;
     font-size: 30px;
 }
+}
 
-.caixa-final p {
+.caixa-final {
+    p {
     font-size: 19px;
     margin-bottom: 25px;
 }
+}
 
-.caixa-final button {
+.caixa-final {
+    button {
     padding: 12px 25px;
     font-size: 17px;
     border: none;
@@ -42,7 +47,8 @@ body {
     cursor: pointer;
     font-weight: bold;
 }
+}
 
 .caixa-final button:hover {
-    transform: scale(1.05);
+    transform: scale(1.1);
 }

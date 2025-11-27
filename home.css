@@ -1,134 +1,143 @@
-*{
+/* --- RESET --- */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+body {
+    background: #e9eef1;
     font-family: Arial, Helvetica, sans-serif;
-   scroll-padding-top: 11.5rem;
-    scroll-behavior: smooth;
 }
 
-:root{
-    font-size: 62.5%;
-}
-
-body{
-    font-size: 1.6rem;
-}
-
-header{
-    background-color: darkgreen;
-    position: fixed;
+/* ------------------------------- */
+/* -----------  HEADER  ---------- */
+/* ------------------------------- */
+header {
+    background: #0c310a;
     width: 100%;
-    height: 12rem;
+    height: 70px;
     display: flex;
     align-items: center;
-    justify-content: center;
-    z-index: 10;
-    
-
-    .header-container{
-        width: 100%;
-        max-width: 1220px;
-        margin-inline: auto;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 2rem;
-        
-
-        h1{
-            color:#fff;
-        }
-
-
-        ul{
-            list-style: none;
-            display: flex;
-            gap: 6rem;
-            justify-content: center;
-        }
-
-        a{
-            color: #fff;
-            text-decoration: none;
-            font-weight: 700;
-        }
-
-        li:hover{
-            transform: scale(1.1);
-            transition: 0.4s;
-        }
-    }
 }
 
-main{
-    background-color: rgb(210, 211, 196);
-    padding-block: 5rem;
+.header-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.main-container{
-
-max-width: 1220px;
-margin-inline: auto;
-padding-block: 14.8rem 4rem;
-margin: 0 auto;
-
-h2{
-    text-align: center;
-    margin-bottom: 2rem;
+.header-container h1 {
+    color: white;
+    font-size: 34px;
+    font-weight: 700;
 }
 
-p{
-    max-width: 60rem;
-    text-align: center;
-    margin-inline: auto;
-    line-height: 2.5rem;
+/* Menu */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
 }
 
-mark{
-    background: #b6e72e;
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
 }
 
-section{
-    margin-bottom: 4rem;
-
-    div{
-        width: 6rem;
-        height: 6rem;
-        background: rgb(9, 78, 44);
-        margin-inline: auto;
-        margin-bottom: 2rem;
-    }
-
-    .purple{
-        background: red;
-    }
-}
+nav ul li:hover {
+    transform: scale(1.07);
+    transition: 0.3s;
 }
 
-#relative{
-    .purple{
-        position: relative;
-        top: 3rem;
-        left: 5rem;
-    }
+/* ------------------------------ */
+/* ----------  BANNER  ---------- */
+/* ------------------------------ */
+
+.banner {
+    width: 100%;
+    height: 320px;
+    background-image: url("banner\ \(2\).png"); /* coloque sua imagem real aqui */
+    background-size: cover;
+    background-position: center;
+    position: relative;
 }
 
-#absolute{
-.blue{
+.banner-texto {
     position: absolute;
-    bottom: 2rem;
-    left: 2rem;
-}
+    left: 50px;
+    bottom: 40px;
+
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 25px;
+    border-radius: 8px;
+
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
 }
 
-.arrow{
-    background-color: #36d19d;
-    width: fit-content;
-    padding: 1rem;
-   border-radius: 50%;
-   position: absolute; 
-   position: fixed;
-   bottom: 4rem;
-   right: 4rem;
+/* ------------------------------ */
+/* -----------  CARDS  ---------- */
+/* ------------------------------ */
+.container {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 450px;
+    padding: 30px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+.card h2 {
+    font-size: 22px;
+    color: #0055a6;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+/* imagem dos cards */
+.img-card {
+    width: 180px;
+    position: absolute;
+    right: 20px;
+    top: 50px;
+    border-radius: 10px;
+}
+
+/* ------------------------------ */
+/* --------- CARD GRANDE -------- */
+/* ------------------------------ */
+.grande {
+    width: 750px;
+    background: white;
+    border-radius: 22px;
+    text-align: center;
+    padding: 40px;
+    margin-top: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+}
+
+.titulo-explicacao {
+    font-size: 24px;
+    color: #0055a6;
+    margin-bottom: 18px;
+    text-decoration: underline solid #4455ff 3px;
 }
